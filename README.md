@@ -2,7 +2,9 @@
 
 Personal portfolio website for **Sharanya Prasad Meruga**, Talent Acquisition Lead (Hyderabad, India).
 
-A fast, mobile-friendly static site — plain HTML, CSS and JavaScript, no build step — hosted free on GitHub Pages. Includes light/dark mode.
+**Live site:** https://sharanya.sumanthkarlapudi.in
+
+A fast, mobile-friendly static site — plain HTML, CSS and JavaScript, no build step — hosted on Vercel. Every commit to `main` deploys automatically. Includes light/dark mode.
 
 ## ✏️ How to update the content
 
